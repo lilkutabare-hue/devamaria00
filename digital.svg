@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="225" viewBox="0 0 450 225">
+<title>DEVAMARIA00</title>
+<defs>
+<path id="s0" d="M5 2.5L7.5 0H22.5L25 2.5L22.5 5H7.5Z M0 8L3.5 4.5L5 6V16L2.5 18.5L0 16Z M25 6L26.5 4.5L30 8V16L27.5 18.5L25 16Z M0 24L2.5 21.5L5 24V34L3.5 35.5L0 32Z M25 24L27.5 21.5L30 24V32L26.5 35.5L25 34Z M5 37.5L7.5 35H22.5L25 37.5L22.5 40H7.5Z"/>
+<path id="sD" d="M2 0H22L27 5H7Z M0 3L5 8V16L2.5 18.5L0 16Z M25 7L30 12V16L27.5 18.5L25 16Z M0 24L2.5 21.5L5 24V32L0 37Z M25 24L27.5 21.5L30 24V28L25 33Z M2 40L7 35H27L22 40Z"/>
+<path id="sE" d="M2 0H30L25 5H7Z M0 3L5 8V16L2.5 18.5L0 16Z M4 20L6.5 17.5H22L24.5 20L22 22.5H6.5Z M0 24L2.5 21.5L5 24V32L0 37Z M2 40L7 35H25L30 40Z"/>
+<path id="sV" d="M0 0L5 5V16L2.5 18.5L0 16Z M25 5L30 0V16L27.5 18.5L25 16Z M0 24L2.5 21.5L5 24V25L14 34V40L0 27Z M16 34L25 25V24L27.5 21.5L30 24V27L16 40Z"/>
+<path id="sA" d="M2 0H28L23 5H7Z M0 2.5L5 7.5V16L2.5 18.5L0 16Z M25 7.5L30 2.5V16L27.5 18.5L25 16Z M4 20L6.5 17.5H23.5L26 20L23.5 22.5H6.5Z M0 24L2.5 21.5L5 24V35L0 40Z M25 24L27.5 21.5L30 24V40L25 35Z"/>
+<path id="sM" d="M2 0H28L23 5H7Z M0 2.5L5 7.5V16L2.5 18.5L0 16Z M25 7.5L30 2.5V16L27.5 18.5L25 16Z M12.5 10L15 7.5L17.5 10V20L15 22.5L12.5 20Z M0 24L2.5 21.5L5 24V35L0 40Z M25 24L27.5 21.5L30 24V40L25 35Z"/>
+<path id="sR" d="M2 0H23L28 5H7Z M0 3L5 8V16L2.5 18.5L0 16Z M25 7H30V16L27.5 18.5L25 16Z M4 20L6.5 17.5H23.5L26 20L23.5 22.5H6.5Z M0 24L2.5 21.5L5 24V35L0 40Z M9 25H16L29 37L26 40L23 39Z"/>
+<path id="sI" d="M0 5L5 0V16L2.5 18.5L0 16Z M0 24L2.5 21.5L5 24V40L0 35Z"/>
+<path id="k0" d="M0 0H30V28H0ZM8 7V21H22V7Z"/>
+<path id="kD" d="M0 0H30V13L16 28H0ZM8 7V21H13L22 11V7Z"/>
+<path id="kE" d="M0 0H32L28 7H8V11H28L24 17H8V21H30L26 28H0Z"/>
+<path id="kV" d="M-3 0H6L17 17L26 0H35L17 32Z"/>
+<path id="kA" d="M0 28V12L15 -4L30 12V28H22V23H13L9 16H22V15L15 7L8 15V28Z"/>
+<path id="kM" d="M0 28V-3L16.5 12L33 -3V28H25V13L16.5 21L8 13V28Z"/>
+<path id="kR" d="M0 0H33L18 14L33 28H21L9 14L16 7H8V28H0Z"/>
+<path id="kI" d="M0 0H8V28H0Z"/>
+<g id="upper" transform="matrix(1.17962 0 0 1 5 134)">
+<use href="#sD" x="0"/>
+<use href="#sE" x="36"/>
+<use href="#sV" x="72"/>
+<use href="#sA" x="108"/>
+<use href="#sM" x="148"/>
+<use href="#sA" x="184"/>
+<use href="#sR" x="220"/>
+<use href="#sI" x="256"/>
+<use href="#sA" x="267"/>
+<use href="#s0" x="307"/>
+<use href="#s0" x="343"/>
+</g>
+<g id="lower" transform="matrix(1.18137 0 -0.165 1 28 177.5)">
+<use href="#kD" x="0"/>
+<use href="#kE" x="31.65"/>
+<use href="#kV" x="65.65"/>
+<use href="#kA" x="100.65"/>
+<use href="#kM" x="132.3"/>
+<use href="#kA" x="166.95000000000002"/>
+<use href="#kR" x="198.60000000000002"/>
+<use href="#kI" x="233.10000000000002"/>
+<use href="#kA" x="242.75000000000003"/>
+<use href="#k0" x="274.40000000000003"/>
+<use href="#k0" x="306.05"/>
+</g>
+<linearGradient id="glass" x1="0" x2="0.22" y2="1">
+ <stop stop-color="#ff7966"/><stop offset=".18" stop-color="#c00a17"/><stop offset=".37" stop-color="#ff5b50"/><stop offset=".6" stop-color="#91000c"/><stop offset=".91" stop-color="#ff393a"/><stop offset="1" stop-color="#ff9072"/>
+</linearGradient>
+<linearGradient id="edge" x2=".03" y2="1">
+ <stop stop-color="#907374"/><stop offset=".24" stop-color="#322128"/><stop offset=".65" stop-color="#1b0c0f"/><stop offset=".9" stop-color="#664342"/><stop offset="1" stop-color="#261716"/>
+</linearGradient>
+</defs>
+<use href="#upper" fill="black" stroke="black" stroke-width="4.6" stroke-linejoin="round"/>
+<use href="#upper" fill="url(#glass)" stroke="#380308" stroke-width=".34"/>
+<use href="#lower" fill="#010001" fill-rule="evenodd" stroke="url(#edge)" stroke-width=".58"/>
+</svg>

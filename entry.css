@@ -1,0 +1,128 @@
+/* The lock sits directly on the same matrix as the store. */
+html:has(body.gated),body.gated{overflow:hidden;overscroll-behavior:none}
+body.gated>:is(#top,#stage,#foot,#pet,#toast){opacity:0!important;pointer-events:none}
+body.gated:not(.still) #sky.original>div{display:block}
+body.gated:not(.still) #sky.original canvas{visibility:hidden}
+#gate{padding:0;border:0;background:transparent;overflow:visible;max-width:none;max-height:none;width:min(87vw,43vh,404px);width:min(87vw,43svh,404px);margin:auto}
+#gate::backdrop{background:#05000022}
+.seal{width:100%;aspect-ratio:1/1.82;user-select:none;-webkit-user-select:none;position:relative;-webkit-touch-callout:none;isolation:isolate}
+.seal button{display:block;position:absolute;touch-action:none;min-height:0;outline:none}
+.seal button>*{pointer-events:none}
+.seal img,.seal canvas{width:100%;height:auto;image-rendering:pixelated}
+.seal canvas{display:none}
+.seal .pixel canvas{display:block}
+.seal .pixel img{display:none}
+.keyhole{inset:0 auto auto 0;width:100%;aspect-ratio:1;filter:contrast(1.22) brightness(1.15) drop-shadow(0 0 7px #c00b2790);transition:filter .15s steps(3)}
+.slotLight{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .16s steps(4);filter:drop-shadow(0 0 3px #d10020)}
+.runes{font:700 14px var(--mono);letter-spacing:1px}
+.runes tspan:nth-child(3){fill:#ffb5ac}
+.edge{stroke-dasharray:13 83}
+.flashes{opacity:0;filter:drop-shadow(0 0 7px red)}
+#gate:is(.near,.accept) .flashes{opacity:1}
+#gate:is(.near,.accept) .keyhole::after{visibility:hidden}
+body:not(.still) #gate:is(.near,.accept) .flashes use{transform-box:fill-box;transform-origin:center;animation:ruby .84s steps(8) infinite alternate}
+.flashes use:nth-child(even){animation-delay:-.48s!important}
+body:not(.still) #gate:is(.near,.accept) .edge{animation:litEdge 1.28s linear infinite}
+body:not(.still) #gate:is(.near,.accept) .runes{animation:stream .96s steps(12) infinite}
+@keyframes litEdge{to{stroke-dashoffset:-96}}
+@keyframes stream{to{transform:translateY(78px)}}
+@keyframes ruby{0%{transform:scale(.38);opacity:.35}100%{transform:scale(1.05);opacity:.95}}
+.trail{position:absolute;top:56%;left:48%;width:4%;display:grid;gap:2px;justify-items:center}
+.trail i{width:100%;aspect-ratio:2/1;background:#ff3542;clip-path:polygon(0 100%,0 66%,20% 66%,20% 33%,40% 33%,40% 0,60% 0,60% 33%,80% 33%,80% 66%,100% 66%,100% 100%,68% 100%,68% 72%,32% 72%,32% 100%);animation:beckon 1.45s steps(4) infinite}
+.trail i:nth-child(2){animation-delay:-.22s}
+.trail i:nth-child(3){animation-delay:-.44s}
+.passkey{top:65%;left:32%;width:36%;aspect-ratio:58/102;cursor:grab;transform-origin:50% 7%;will-change:transform}
+.metalKey{position:absolute;inset:0;overflow:hidden;filter:drop-shadow(0 2px 1px #000) drop-shadow(0 0 6px #ea001d72);transform-origin:center 9%;animation:offer 2s steps(12) infinite}
+.seal .metalKey img{position:absolute;top:0;left:0;width:1600%;height:100%;max-width:none;image-rendering:pixelated}
+#gate.accept .metalKey img{animation:ward .31s .105s steps(15,end) forwards}
+@keyframes ward{to{transform:translateX(-93.75%)}}
+.passkey:focus-visible .metalKey{filter:drop-shadow(0 0 7px #ff001ea0) contrast(1.07)}
+.passkey:hover .metalKey,.keyhole:hover{filter:drop-shadow(0 0 9px #ff001e) brightness(1.23)}
+.keyhole::after{content:"27139045621730248569";position:absolute;top:38%;left:47%;width:6%;height:21%;text-align:center;letter-spacing:.08em;overflow:hidden;white-space:pre-wrap;word-break:break-all;line-height:1.04;font-family:var(--mono);font-size:min(3.2vw,1.59vh,15px);color:#e30623;opacity:.72;animation:decode 1.65s steps(7) infinite;mask-image:linear-gradient(transparent,#000 35%,#000 55%,transparent)}
+@keyframes decode{from{padding-top:0}to{padding-top:14%}}
+#gate:is(.drag,.accept) .metalKey{animation:none}
+#gate:is(.drag,.accept) .trail{visibility:hidden}
+.drag .passkey{cursor:grabbing}
+.drag .slotLight{opacity:.28}
+#gate:is(.near,.accept) .keyhole{filter:drop-shadow(0 0 11px #d40020) brightness(1.15)}
+#gate:is(.near,.accept) .slotLight{opacity:1}
+#gate.accept .passkey{pointer-events:none}
+#gate.accept .metalKey{outline:none}
+#gate.accept .keyhole{animation:unseal .5s .41s steps(11) forwards}
+@keyframes unseal{
+  0%{transform:scale(1)}
+  25%{transform:scale(.94);filter:drop-shadow(0 0 13px #fa0018) brightness(2)}
+  100%{transform:scale(1.45);opacity:0;filter:drop-shadow(0 0 32px #ff1229)}
+}
+@keyframes offer{0%,100%{transform:translateY(0)}50%{transform:translateY(-5%)}}
+@keyframes beckon{0%,85%,100%{opacity:.22}32%{opacity:1}}
+/* The same three cast pendants as the large previews, rendered to one sprite sheet. */
+.portals{position:relative;height:80px;margin:-80px auto 0;display:flex;justify-content:center;align-items:flex-start;gap:clamp(0px,4vw,48px)}
+.portals a{display:grid;justify-items:center;gap:2px;min-width:76px;color:var(--link);font:12px/1.15 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.portals i{display:block;width:52px;aspect-ratio:1;overflow:hidden;position:relative}
+.portals i::before{content:'';position:absolute;left:0;top:0;width:100%;height:6000%;background:url('/devamaria00/relics.webp') var(--start,0%) top/300% 100% no-repeat;animation:pendant 6.4s steps(60,end) infinite paused}
+.portals .heart i::before{--start:50%;animation-delay:-.34s}
+.portals .star i::before{--start:100%;animation-delay:-.67s}
+body:not(.gated) .portals.moving i::before{animation-play-state:running}
+.portals a:is(:hover,:focus-visible) i{filter:drop-shadow(0 0 4px #ff001c);transform:scale(1.12)}
+.portals a:active i{transform:scale(.9)}
+.portals a:hover{color:#ffe7eb}
+@keyframes pendant{to{transform:translateY(-100%)}}
+.relock{width:34px;min-height:32px;vertical-align:middle}
+.relock img{width:29px;height:29px;margin:auto;image-rendering:pixelated}
+.relock:hover img{filter:drop-shadow(0 0 3px #f21)}
+body.still .portals i::before,body.still .seal *{animation:none!important;transition:none!important}
+@media(min-width:768px){
+ .portals a{font:12px/1.15 var(--face);letter-spacing:.11em}
+ .portals i{width:60px}
+ .portals{height:102px;margin-top:-102px}
+}
+@media(max-height:460px){#gate{width:min(80vw,49svh)}}
+@media(prefers-reduced-motion:reduce){.seal *{animation:none!important;transition:none!important}}
+
+.reel{touch-action:pan-y pinch-zoom;cursor:grab}
+.reel,.reel *{-webkit-touch-callout:none;-webkit-user-drag:none;-webkit-user-select:none;user-select:none}
+.reel>*{pointer-events:none}
+.reel.spinning{cursor:grabbing}
+.vault{width:min(252px,100%);margin:0 auto 56px}
+#vault{display:flex;align-items:center;border-bottom:1px solid var(--line);transition:border-color .15s}
+#vault:focus-within{border-color:var(--ink)}
+#vault input{background:#0005;border:none;padding:8px 0;letter-spacing:.15em;outline:none;color:var(--title);caret-color:var(--red)}
+#vault input::placeholder{color:var(--link);letter-spacing:.09em}
+#vault button{width:44px;flex-shrink:0;display:grid;place-items:center}
+.vault [role=status]{min-height:24px;margin:12px auto;font:14px var(--mono);letter-spacing:.12em}
+[data-page=shop]:not(.productPage) .heading{padding-top:48px}
+body>.portals{display:none}
+@media(max-width:767px),(pointer:coarse) and (max-height:520px){
+ :root{--charm:clamp(34px,6svh,48px);--dock:calc(var(--charm) + 32px + env(safe-area-inset-bottom));scroll-padding-bottom:calc(var(--dock) + 8px)}
+ body:not([data-page=admin]){padding-bottom:var(--dock)}
+ body:not(.gated,.inDialog,[data-page=admin])>.portals{
+  display:flex;position:fixed;inset:auto 0 0;margin:0;z-index:10;gap:0;align-items:center;
+  height:var(--dock);padding:4px max(6px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(6px,env(safe-area-inset-left));
+  background:linear-gradient(transparent,#030000f2 26%,#000 85%);isolation:isolate
+ }
+ body>.portals a{width:min(33.33%,145px);min-width:0;font:12px/1.1 var(--mono);gap:1px;text-shadow:0 1px 3px #000;touch-action:manipulation}
+ body>.portals i{width:var(--charm)}
+ body>.portals a[aria-current]{color:#ffe1dc;text-shadow:0 0 6px red}
+ body>.portals a[aria-current] i{filter:drop-shadow(0 0 4px #ff001c)}
+ #toast{bottom:calc(var(--dock) + 10px)}
+ #foot{padding-bottom:24px}
+ .vault{margin-bottom:20px}
+}
+@media(max-height:520px) and (pointer:coarse){
+ .mast .homeLink{width:min(260px,48%);margin:12px auto}
+ .mast{padding-block:4px}
+ #stage,.mast,#foot{width:calc(100% - max(20px,env(safe-area-inset-left)) - max(20px,env(safe-area-inset-right)))}
+}
+
+#top .nav-home{display:none}
+@media(max-width:767px),(pointer:coarse) and (max-height:520px){
+ body:not([data-page=admin]) #top .nav-home{display:block}
+ body:not([data-page=admin]) :is(#top,#foot) :is(.nav-shop,.nav-tattoo,.nav-archive){display:none}
+ body:not([data-page=admin]) #top .more{display:block}
+ body:not([data-page=admin]) #top .nav-contact{display:none}
+}
+@media(max-width:767px){
+ .reel{margin-bottom:max(80px,calc(100svh - 365px - (100vw - 40px)*.84))}
+}
+
